@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.22.0 (2026-12-14)
+
+## What's Changed
+* chore(deps): bump distroless/cc-debian13 from `46bae19` to `1472269` in the docker group by @dependabot[bot] in https://github.com/HitKeep/hitkeep/pull/537
+* feat: streamline sign-in and redesign analytics emails by @PascaleBeier in https://github.com/HitKeep/hitkeep/pull/540
+* feat(analytics): connect Search Console, AI visibility and historical GA4 views by @PascaleBeier in https://github.com/HitKeep/hitkeep/pull/541
+
+
+**Full Changelog**: https://github.com/HitKeep/hitkeep/compare/v2.21.1...v2.22.0
+
 ## 2.21.1 (2026-12-10)
 
 ## What's Changed
